@@ -1,0 +1,18 @@
+#include<iostream>
+#include<iomanip>
+using namespace std;
+int main()
+{
+    cout<<setw(5)<<"XXX"<<setfill(' ');
+    for(int i=1;i<=5;i++){
+    if(i==1 || i==5){
+    cout<<endl<<setw(2)<<"X"<<setw(4)<<"X";
+    }
+    if(i==2 || i==3 || i==4){
+    cout<<endl<<setw(1)<<"X"<<setw(6)<<"X";
+    }
+}
+    cout<<endl<<setw(5)<<"XXX"<<setfill(' ');
+    return 0;
+    
+}
